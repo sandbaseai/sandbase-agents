@@ -1,0 +1,115 @@
+{
+  "name": "run_company_research",
+  "description": "Research a company and generate a structured business report with sources.",
+  "input_schema": {
+    "type": "object",
+    "required": ["company"],
+    "properties": {
+      "company": {
+        "type": "string",
+        "description": "Company name or website."
+      },
+      "research_goal": {
+        "type": "string",
+        "description": "Why this research is needed."
+      },
+      "focus_areas": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Focus areas such as product, customers, funding, competitors, GTM, technology."
+      },
+      "output_language": {
+        "type": "string",
+        "enum": ["en", "zh"],
+        "default": "en"
+      },
+      "max_sources": {
+        "type": "integer",
+        "default": 8,
+        "minimum": 1,
+        "maximum": 20
+      }
+    }
+  },
+  "output_schema": {
+    "type": "object",
+    "required": ["summary", "company_profile", "key_findings", "sources", "report_markdown"],
+    "properties": {
+      "summary": { "type": "string" },
+      "company_profile": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "website": { "type": "string" },
+          "category": { "type": "string" },
+          "description": { "type": "string" },
+          "headquarters": { "type": "string" },
+          "founded_year": { "type": "string" }
+        }
+      },
+      "products": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "customers": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "competitors": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "technology_signals": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "recent_updates": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "key_findings": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "opportunities": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "risks": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "recommended_next_steps": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["title", "url"],
+          "properties": {
+            "title": { "type": "string" },
+            "url": { "type": "string" },
+            "publisher": { "type": "string" },
+            "retrieved_at": { "type": "string" }
+          }
+        }
+      },
+      "report_markdown": {
+        "type": "string"
+      }
+    }
+  },
+  "error_schema": {
+    "type": "object",
+    "required": ["code", "message"],
+    "properties": {
+      "code": { "type": "string" },
+      "message": { "type": "string" },
+      "retryable": { "type": "boolean" }
+    }
+  }
+}
+

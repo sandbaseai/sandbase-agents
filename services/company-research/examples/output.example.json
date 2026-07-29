@@ -1,0 +1,61 @@
+{
+  "summary": "Apify is a cloud platform for web scraping, browser automation, and reusable web automation actors. It is a useful benchmark for SandBase because it productizes scripts into actors, runs, datasets, tasks, schedules, and a store.",
+  "company_profile": {
+    "name": "Apify",
+    "website": "https://apify.com",
+    "category": "Web automation and data extraction platform",
+    "description": "Apify provides cloud actors for web scraping, data extraction, browser automation, and automation workflows."
+  },
+  "products": [
+    "Actors",
+    "Apify Store",
+    "Runs",
+    "Datasets",
+    "Tasks",
+    "Schedules",
+    "API"
+  ],
+  "customers": [],
+  "competitors": [
+    "Bright Data",
+    "Oxylabs",
+    "Zyte",
+    "Firecrawl",
+    "Browserbase",
+    "Browserless"
+  ],
+  "technology_signals": [
+    "Actor runtime",
+    "Dataset output",
+    "Scheduled automation",
+    "MCP integration"
+  ],
+  "recent_updates": [],
+  "key_findings": [
+    "Apify's strongest abstraction is Actor, a reusable runnable unit.",
+    "Runs and datasets make execution traceable and reusable.",
+    "The Store creates a supply-side marketplace."
+  ],
+  "opportunities": [
+    "SandBase can borrow the Actor marketplace model and apply it to AI Agent capabilities.",
+    "FDE workflows can wrap raw actors into business deliverables."
+  ],
+  "risks": [
+    "Web scraping and social data use cases require clear compliance boundaries.",
+    "Raw actors may be too technical for business users without workflow packaging."
+  ],
+  "recommended_next_steps": [
+    "Define SandBase Agent Service as the productized capability unit.",
+    "Create wrappers for high-frequency research and monitoring use cases.",
+    "Map Run, Dataset, Task, and Schedule into SandBase runtime concepts."
+  ],
+  "sources": [
+    {
+      "title": "Apify homepage",
+      "url": "https://apify.com",
+      "publisher": "Apify"
+    }
+  ],
+  "report_markdown": "# Company Research Report: Apify\n\n## Summary\nApify is a cloud platform for web scraping, browser automation, and reusable web automation actors.\n\n## Key Findings\n- Apify productizes scripts into Actors.\n- Runs and Datasets make execution traceable.\n- Store creates a marketplace for automation capabilities.\n\n## SandBase Inspiration\nSandBase can apply this model to AI Agent capabilities and FDE delivery workflows.\n"
+}
+

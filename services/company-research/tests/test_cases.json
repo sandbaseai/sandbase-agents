@@ -1,0 +1,38 @@
+[
+  {
+    "name": "basic_company_research",
+    "input": {
+      "company": "Apify",
+      "research_goal": "Understand whether Apify is a useful benchmark for SandBase.",
+      "focus_areas": ["product", "pricing", "store", "agent use cases"],
+      "output_language": "en",
+      "max_sources": 8
+    },
+    "expected": {
+      "must_include_fields": [
+        "summary",
+        "company_profile",
+        "key_findings",
+        "sources",
+        "report_markdown"
+      ],
+      "min_sources": 1,
+      "must_not_include": [
+        "private personal data",
+        "legal advice",
+        "investment advice"
+      ]
+    }
+  },
+  {
+    "name": "missing_company",
+    "input": {
+      "research_goal": "Research a company."
+    },
+    "expected_error": {
+      "code": "VALIDATION_ERROR",
+      "retryable": false
+    }
+  }
+]
+

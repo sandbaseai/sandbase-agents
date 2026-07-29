@@ -1,0 +1,44 @@
+{
+  "id": "company-research",
+  "name": "Company Research",
+  "version": "0.1.0",
+  "type": "agent_service",
+  "category": "research",
+  "description": "Research a company and generate a structured business report with sources for sales, FDE delivery, BD, and founder decisions.",
+  "provider": {
+    "name": "third-party-vendor",
+    "homepage": "https://example.com",
+    "contact": "team@example.com"
+  },
+  "runtime": {
+    "type": "function",
+    "provider": "sandbase"
+  },
+  "entry": "run_company_research",
+  "auth": {
+    "required": false,
+    "providers": [],
+    "notes": "This example uses public web research. External providers may require API keys in production."
+  },
+  "skills": [
+    {
+      "id": "company-research",
+      "path": "./skills/company-research/skill.md",
+      "description": "Use when an agent needs to research a company, customer, competitor, investor, or partner."
+    }
+  ],
+  "system_prompt": "./prompts/system.md",
+  "function_schema": "./functions/run.schema.json",
+  "examples": [
+    "./examples/input.example.json",
+    "./examples/output.example.json",
+    "./examples/report.example.md"
+  ],
+  "artifacts": ["json", "markdown", "dataset"],
+  "tags": ["research", "company", "sales", "fde", "bd", "agent-workflow"],
+  "pricing": {
+    "model": "per_run",
+    "unit": "run",
+    "suggested_price_usd": 0.05
+  }
+}
